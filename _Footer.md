@@ -1,1 +1,1 @@
-STEM Robocamp for Educators | Summer 2018
+**STEM Robocamp for Educators | Summer 2018**
