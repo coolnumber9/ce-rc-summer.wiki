@@ -12,9 +12,10 @@
 ***
 ## Familiarization of the Parts provided by the kit
 - Arduino Uno
+![arduinouno](https://github.com/coolnumber9/ce-rc-summer/blob/master/imgs/parts-arduino-uno.png)
 - Battery snap 
 - Breadboard
-![breadboard-image](https://1drv.ms/i/s!Am6i_KZsH4nxkSqDz2d7HMswDu0t)
+![breadboard-image](https://github.com/coolnumber9/ce-rc-summer/blob/master/imgs/parts-bb.png)
 - Capacitors?
 - DC Motor
 - Diode
@@ -27,6 +28,7 @@
 - Potentiometer
 - Push buttons
 - Resistors
+![resistors](https://github.com/coolnumber9/ce-rc-summer/blob/master/imgs/parts-resistor.png)
 - Servo motor
 - Temperature sensor
 - Transistor
